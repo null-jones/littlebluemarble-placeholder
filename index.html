@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Little Blue Marble: coming soon</title>
+  <meta name="description" content="Personalized prints of Earth, made from a satellite image of the day you choose. Coming soon.">
+  <!-- Kept out of search results, like the invite-only launch that replaces it. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FBFAF6">
+  <link rel="canonical" href="https://littlebluemarble.com/">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Little Blue Marble">
+  <meta property="og:title" content="Little Blue Marble: coming soon">
+  <meta property="og:description" content="Personalized prints of Earth, made from a satellite image of the day you choose.">
+  <meta property="og:url" content="https://littlebluemarble.com/">
+  <meta property="og:image" content="https://littlebluemarble.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A square print of Earth from space in a black frame with a white mount, beside the words Little Blue Marble">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/fonts/Fraunces-subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="banner"><strong>Coming soon.</strong> We’re not taking orders yet.</p>
+    <div class="store-width bar">
+      <a class="wordmark" href="/">Little Blue Marble <img src="/marble-16.svg" alt="" width="32" height="32"></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop-hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Personalized Earth prints</p>
+        <h1>Your moment,<br><em>from above.</em></h1>
+        <p class="intro">See Earth on the day you met, got married or welcomed someone new. Add your words to a satellite image from that day and we’ll print it for you.</p>
+        <p class="note">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Our shop opens soon
+        </p>
+        <p class="small">Giclée prints, framed or acrylic</p>
+      </div>
+      <figure class="gallery">
+        <div class="artwork">
+          <img id="scene" src="/renders/black-frame-front.jpg" width="1000" height="1000" fetchpriority="high"
+            alt="A square satellite print of Earth in a black frame with a wide white mount, hanging on a pale wall">
+        </div>
+        <figcaption hidden>
+          <span id="frame-label" aria-live="polite">Black frame</span>
+          <button type="button" aria-label="Preview black frame" aria-pressed="true" data-frame="black"><span style="background:#0c0c0c"></span></button>
+          <button type="button" aria-label="Preview white frame" aria-pressed="false" data-frame="white"><span style="background:#fff"></span></button>
+          <button type="button" aria-label="Preview natural frame" aria-pressed="false" data-frame="natural"><span style="background:#b8956a"></span></button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <ul class="benefits">
+      <li>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/><path d="M3 16h26M6 8q10 6 20 0M6 24q10-6 20 0"/></svg>
+        <div>Real satellite imagery<small>Captured on your chosen day</small></div>
+      </li>
+      <li>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M3 3h26v26H3zM7 7h18v18H7z"/><circle cx="16" cy="15" r="5"/><path d="M13 22h6"/></svg>
+        <div>Made to order<small>Paper, framed or acrylic prints</small></div>
+      </li>
+      <li>
+        <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 23V7h18v16H11m9-11h5l5 6v5h-2m-8 0h2M2 23h3"/><circle cx="8" cy="23" r="3"/><circle cx="25" cy="23" r="3"/></svg>
+        <div>Delivery<small>Shipping to Canada and the United States</small></div>
+      </li>
+    </ul>
+
+    <section class="closing-print" aria-labelledby="closing-heading">
+      <div class="store-width">
+        <h2 id="closing-heading">Which day will <em>you frame?</em></h2>
+        <p>Have a date in mind? Keep it handy for when we open.</p>
+      </div>
+      <canvas id="globe" width="72" height="72" aria-hidden="true"></canvas>
+      <button type="button" id="globe-control" aria-label="Pause Earth rotation" hidden>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 2h3v12H3zM10 2h3v12h-3z"/></svg>
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <nav aria-label="Footer">
+        <a href="https://dearbluedot.com/">Dear Blue Dot Press</a>
+        <a href="mailto:help@littlebluemarble.com">Contact</a>
+      </nav>
+      <div class="legal">
+        <p>Satellite image: contains modified EUMETSAT data, used under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Night lights: NASA Black Marble.</p>
+        <p>© <span id="year">2026</span> Little Blue Marble</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
